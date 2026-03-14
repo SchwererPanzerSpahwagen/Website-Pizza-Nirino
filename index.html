@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Nirino</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Average+Sans&family=Black+Han+Sans&family=Caudex:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="logo">
+            <img src="Logo.png" alt="Pizza Nirino Logo">
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-btn active" data-target="home">Home</a></li>
+                <li><a href="#story" class="nav-btn" data-target="story">Nirino's Story</a></li>
+                <li><a href="#menu" class="nav-btn" data-target="menu">Menu</a></li>
+                <li><a href="#location" class="nav-btn" data-target="location">Location</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        
+        <!-- ================= HOME PAGE ================= -->
+        <section id="home" class="page-section active-page">
+            <div class="hero-section">
+                <div class="hero-red-bg">
+                    <div class="hero-text">
+                        <h1>SUPER CREAMY<br>EXTRA BIG</h1>
+                    </div>
+                </div>
+                <div class="hero-yellow-bar"></div>
+                <img src="Header Pizza.png" alt="Extra Big Pizza" class="hero-pizza-img">
+            </div>
+
+            <div class="favorite-section">
+                <h2>MOST FAVOURITE</h2>
+                <div class="favorite-container">
+                    <div class="fav-card bg-cheese-cross">
+                        <div class="fav-content">
+                            <h3><span style="color: #FFAE00;">CHEESE</span><br>CROSS</h3>
+                            <button class="more-btn" onclick="goToMenu()">More</button>
+                        </div>
+                        <img src="pizza favourite.png" alt="Cheese Cross" class="fav-pizza-img cheese-pizza"> <!-- actually it's Cheese Cross -->
+                        <img src="Logo.png" class="fav-logo" alt="logo">
+                    </div>
+                    <div class="fav-card bg-carbonara">
+                        <div class="fav-content">
+                            <h3 class="caudex-font">CARBONARA<br>PASTA</h3>
+                            <button class="more-btn" onclick="goToMenu()">More</button>
+                        </div>
+                        <img src="Carbonara.png" alt="Carbonara Pasta" class="fav-pasta-img">
+                        <img src="Logo.png" class="fav-logo" alt="logo">
+                    </div>
+                </div>
+            </div>
+
+            <div class="friends-section">
+                <h2>ENJOY WITH FRIENDS</h2>
+                <div class="polaroid-container">
+                    <div class="polaroid left-tilt">
+                        <div class="polaroid-img-box">
+                            <img src="Pizza Family.jpg" alt="Friends eating pizza">
+                        </div>
+                        <div class="pin"></div>
+                    </div>
+                    <div class="polaroid center-tilt">
+                        <div class="polaroid-img-box">
+                            <img src="Share With Friends.jpg" alt="Friends eating pizza">
+                        </div>
+                        <div class="pin"></div>
+                    </div>
+                    <div class="polaroid right-tilt">
+                        <div class="polaroid-img-box">
+                            <img src="Pizza party.jpg" alt="Friends eating pizza">
+                        </div>
+                        <div class="pin"></div>
+                    </div>
+                </div>
+                <button class="location-btn" onclick="goToLocation()">See Location</button>
+            </div>
+
+            <div class="delivery-section">
+                <img src="Delivery man.png" alt="Delivery Man" class="delivery-img">
+                <div class="delivery-text">
+                    <h2>FAST DELIVERY</h2>
+                    <p>From our artisan oven straight to your home. Experience the perfect slice, delivered lightning-fast so you can enjoy every bite while it's still piping hot.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= STORY PAGE ================= -->
+        <section id="story" class="page-section">
+            <div class="story-hero">
+                <div class="story-hero-wrapper">
+                    <img src="Nirino's Story Pizza.jpg" alt="Making Pizza" class="story-img-bg story-img-1">
+                    <div class="story-gradient-overlay"></div>
+                    <div class="story-hero-text left">
+                        <h2>EVERYTHING IS FRESH AND NATURAL</h2>
+                        <p>Crafted by hand, inspired by nature. We believe that the best stories are shared over a warm, crusty pizza made from the finest organic ingredients.</p>
+                    </div>
+                </div>
+                <!-- Since the image provided by user is 4 pieces stitched or similar, let's look at the assets. 
+                     We have "Nirino's Story Lasagna.jpg", "Nirino's Story Pasta.jpg", "Nirino's Story Pizza.jpg", "Nirino's Story Serving.jpg". -->
+                <div class="story-hero-wrapper story-hero-right">
+                    <img src="Nirino's Story Lasagna.jpg" alt="Lasagna" class="story-img-bg story-img-2">
+                </div>
+            </div>
+            <div class="story-hero secondary-hero">
+                <div class="story-hero-wrapper story-hero-left">
+                     <img src="Nirino's Story Serving.jpg" alt="Serving pizza" class="story-img-bg story-img-3">
+                </div>
+                <div class="story-hero-wrapper">
+                    <div class="story-gradient-overlay black-overlay"></div>
+                    <div class="story-hero-text right text-white">
+                        <h2>SERVING SINCE 1999</h2>
+                        <p>Generations of flavor, crafted with heart. From our humble beginnings to your table today, we continue to celebrate the simple joy of a perfect pizza made with love and tradition.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="vision-mission-section">
+                <div class="vision">
+                    <h2>OUR VISION</h2>
+                    <p>To become the ultimate benchmark for artisan pizza where quality, tradition, and flavor meet in every slice.</p>
+                </div>
+                <div class="mission">
+                    <h2>OUR MISSION</h2>
+                    <p>To craft unforgettable dining experiences by combining the freshest natural ingredients with authentic wood-fired techniques.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= MENU PAGE ================= -->
+        <section id="menu" class="page-section">
+            <div class="menu-category">
+                <h2 class="category-title red-title">PIZZA</h2>
+                
+                <div class="pizza-slider-container">
+                    <div class="pizza-slider-track" id="pizzaSlider">
+                        <!-- Slide 1 -->
+                        <div class="pizza-slide">
+                            <div class="menu-item-card">
+                                <div class="card-top-red">
+                                    <img src="pizza favourite.png" alt="Cheese Cross"> <!-- Cheese cross / Cheese Lovers img -->
+                                </div>
+                                <h4>Cheese Cross</h4>
+                                <p>Smoked Beef, Ground Beef with Parmesan Cheese and Tomato Sauce</p>
+                            </div>
+                            <div class="menu-item-card">
+                                <div class="card-top-red">
+                                    <img src="Header Pizza.png" class="supreme-porte-img" alt="Supreme Porte"> <!-- Using supreme burrata as substitute -->
+                                </div>
+                                <h4>Supreme Porte</h4>
+                                <p>Egg & Onion with Mozzarella and BBQ Sauce</p>
+                            </div>
+                            <div class="menu-item-card">
+                                <div class="card-top-red">
+                                    <img src="Hawaiian Pizza-Photoroom.png" alt="Hawaiian">
+                                </div>
+                                <h4>Hawaiian</h4>
+                                <p>Smoked Beef, Crab Stick, Pinapple with Mozzarella</p>
+                            </div>
+                            <div class="menu-item-card">
+                                <div class="card-top-red">
+                                    <img src="Margherita Pizza.png" alt="Margherita">
+                                </div>
+                                <h4>Margherita</h4>
+                                <p>Tomato Sauce, Basil and Mozzarella</p>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="pizza-slide">
+                            <div class="menu-item-card">
+                                <div class="card-top-red">
+                                    <img src="American Deep Dish.png" alt="American Deep Dish">
+                                </div>
+                                <h4>American Deep Dish</h4>
+                                <p>High Crust Pizza with Pepperoni, Paprika & Lot of Cheese</p>
+                            </div>
+                            <div class="menu-item-card">
+                                <div class="card-top-red">
+                                    <img src="Cheese Lovers.png" alt="Cheese Lovers">
+                                </div>
+                                <h4>Cheese Lovers</h4>
+                                <p>Pizza with Riccota, Mozzarella and Cheddar Cheese</p>
+                            </div>
+                            <div class="menu-item-card">
+                                <div class="card-top-red">
+                                    <img src="Supreme Burrata.png" alt="Burrata Dome">
+                                </div>
+                                <h4>Burrata Dome</h4>
+                                <p>Smoked Beef, Basil, Tomato & Burrata Cheese</p>
+                            </div>
+                            <div class="menu-item-card">
+                                <div class="card-top-red">
+                                    <img src="Most Meat.png" alt="Most Meat">
+                                </div>
+                                <h4>Most Meat</h4>
+                                <p>Beef Salami, Ground Beef, Chicken with Tomato Sauce</p>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="pizza-slide">
+                            <div class="menu-item-card">
+                                <div class="card-top-red">
+                                    <img src="Tuna Pizza.png" alt="Chunky Tuna">
+                                </div>
+                                <h4>Chunky Tuna</h4>
+                                <p>Tuna, Olive, Corn, Shallot with Tomato Sauce</p>
+                            </div>
+                            <div class="menu-item-card">
+                                <div class="card-top-red">
+                                    <img src="Funghi.png" alt="Funghi">
+                                </div>
+                                <h4>Funghi</h4>
+                                <p>Champignon Mushroom, Mozzarela with Oregano</p>
+                            </div>
+                            <div class="menu-item-card">
+                                <div class="card-top-red">
+                                    <img src="Garlic Pizza.png" alt="Creamy Garlic">
+                                </div>
+                                <h4>Creamy Garlic</h4>
+                                <p>Garlic Cream, Mushroom, Pepperoni</p>
+                            </div>
+                            <div class="menu-item-card">
+                                <div class="card-top-red">
+                                    <img src="Veggie Vaganza.png" alt="Veggie Vaganza">
+                                </div>
+                                <h4>Veggie Vaganza</h4>
+                                <p>Corn, Shallot, Broccoli, Olive & Mushroom</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-dots">
+                    <span class="dot active" onclick="setSlide(0)"></span>
+                    <span class="dot" onclick="setSlide(1)"></span>
+                    <span class="dot" onclick="setSlide(2)"></span>
+                </div>
+            </div>
+
+            <div class="menu-category dark-category pb-pasta">
+                <h2 class="category-title white-title">PASTA</h2>
+                <div class="pasta-container">
+                    <div class="pasta-card">
+                        <img src="Carbonara.png" alt="Spaghetti Carbonara">
+                        <h4>Spaghetti Carbonara</h4>
+                        <p>Spaghetti with Egg, Pecorino Cheese, Blackpepper and Smoked Beef</p>
+                    </div>
+                    <div class="pasta-card">
+                        <img src="Spagheti Al Nero Di Seppia.png" alt="Spaghetti Al Nero Di Seppia">
+                        <h4>Spaghetti Al Nero Di Seppia</h4>
+                        <p>Spaghetti with Sliced Squid, Squid Ink and Parsley Stalk</p>
+                    </div>
+                    <div class="pasta-card">
+                        <img src="Fettucine Alfredo.png" alt="Fettucine Alfredo">
+                        <h4>Fettucine Alfredo</h4>
+                        <p>Fettucine in a Creamy Sauce with Chicken & Mushroom</p>
+                    </div>
+                    <div class="pasta-card">
+                        <img src="Lasagna.png" alt="Lasagna">
+                        <h4>Lasagna</h4>
+                        <p>Pasta Layers filled with Ground Beef, Bechamel & Mozzarella Cheese in Tomato Sauce</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h2 class="category-title red-title">OTHERS</h2>
+                <div class="others-container">
+                    <div class="others-card">
+                        <img src="Bitterballen.png" alt="Bitterballen">
+                        <h4>Bitterballen</h4>
+                        <p>Dutch Fried Potato Ball with Chopped Meat</p>
+                    </div>
+                    <div class="others-card">
+                        <img src="Cream Soup.png" alt="Cream Soup">
+                        <h4>Cream Soup</h4>
+                        <p>Milky Soup with Basil & Chopped Chicken</p>
+                    </div>
+                    <div class="others-card">
+                        <img src="Caesar Salad.png" alt="Caesar Salad">
+                        <h4>Caesar Salad</h4>
+                        <p>Lettuce, Chopped Chicken, Pecorino, Olive Oil & Bread Crumbles</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= LOCATION PAGE ================= -->
+        <section id="location" class="page-section">
+            <div class="location-header text-center">
+                <h2>ENJOY THE AUTHENTIC TASTE OF ITALIA HERE!</h2>
+            </div>
+            <div class="location-images">
+                <div class="loc-card">
+                    <img src="Nirino Location Exterior.png" alt="Location Exterior">
+                    <p>Jl. Dr. Ir. H. Soekarno No.322, Surabaya</p>
+                </div>
+                <div class="loc-card">
+                    <img src="Nirino Location Interior.png" alt="Location Interior">
+                    <p>Jl. Raya Mulyosari No.233 E, Surabaya</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-left">
+            <img src="Logo.png" alt="Nirino Logo" class="footer-logo">
+            <p>&copy; 2026 - Pizza Nirino</p>
+        </div>
+        <div class="footer-right">
+            <div class="footer-loc">
+                <h4>Location</h4>
+                <p>Jl. Dr. Ir. H. Soekarno No.322, Surabaya<br>Jl. Raya Mulyosari No.233 E, Surabaya</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <div class="social-icons">
+                    <!-- Placeholder icons. Using simple text/emojis if fontawesome is not present, or SVG -->
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M4 4l16 16m0-16L4 20"></path></svg>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
